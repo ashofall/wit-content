@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "slang": [
     [
       "Lowkey",
@@ -85,6 +85,11 @@
       "That tracks",
       "Something makes sense.",
       "Knowing him, that tracks."
+    ],
+    [
+      "I'm not gonna lie",
+      "Introduce a candid opinion.",
+      "I'm not gonna lie, that was pretty good."
     ]
   ],
   "humor": [
@@ -172,6 +177,11 @@
       "Long loading screen",
       "A game takes forever to load.",
       "I've had shorter school days."
+    ],
+    [
+      "Still loading",
+      "Your friend's phone is extremely slow.",
+      "Is it waiting for written permission?"
     ]
   ],
   "vocab": [
@@ -259,6 +269,11 @@
       "Nuance",
       "A subtle difference in meaning.",
       "There's a bit more nuance to it."
+    ],
+    [
+      "Nonchalant",
+      "Appearing calm and unconcerned.",
+      "He was surprisingly nonchalant about it."
     ]
   ],
   "charisma": [
@@ -346,6 +361,11 @@
       "Give credit",
       "Someone shares a clever idea.",
       "Wait, that's actually a really good point."
+    ],
+    [
+      "Pick up on details",
+      "Someone casually mentions an interest.",
+      "Ask about that specific interest."
     ]
   ]
 }
