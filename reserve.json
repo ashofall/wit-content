@@ -1,0 +1,50 @@
+{
+  "slang": [
+    ["I'm not gonna lie", "Introduce a candid opinion.", "I'm not gonna lie, that was pretty good."],
+    ["It's not that deep", "Something isn't worth overthinking.", "Dude, it's not that deep."],
+    ["I feel you", "Show that you understand someone.", "Yeah, I feel you."],
+    ["Out of pocket", "Unexpectedly inappropriate or outrageous.", "That comment was out of pocket."],
+    ["Clutch", "Helpful at exactly the right moment.", "That last-minute save was clutch."],
+    ["I'm here for it", "Express enthusiasm for something.", "Honestly, I'm here for it."],
+    ["Be so for real", "Express playful disbelief.", "You finished already? Be so for real."],
+    ["It grew on me", "You gradually started liking something.", "That song kinda grew on me."],
+    ["I'm torn", "You're struggling to choose.", "I'm torn between the two."],
+    ["That's a stretch", "Something seems exaggerated or unlikely.", "Best movie ever? That's a stretch."]
+  ],
+  "humor": [
+    ["Still loading", "Your friend's phone is extremely slow.", "Is it waiting for written permission?"],
+    ["Wrong direction", "Your friend confidently takes a wrong turn.", "Love the confidence. Questionable navigation."],
+    ["Long voice note", "Someone sends a five-minute voice message.", "Should I listen to this in installments?"],
+    ["Too many photos", "Your friend keeps retaking a picture.", "Are we shooting a magazine cover?"],
+    ["Cold classroom", "The AC is turned way too low.", "I didn't realize we were studying in Antarctica."],
+    ["Group project", "Nobody knows what they're supposed to do.", "I love how organized we are."],
+    ["Weather forecast", "It rains despite a sunny forecast.", "Apparently the sky didn't get the memo."],
+    ["Terrible memory", "You forget something you just said.", "My brain apparently deleted the file."],
+    ["Unexpected effort", "A supposedly easy task takes hours.", "So much for a quick little project."],
+    ["Too many messages", "Your group chat has hundreds of notifications.", "Did I miss an entire civilization?"]
+  ],
+  "vocab": [
+    ["Nonchalant", "Appearing calm and unconcerned.", "He was surprisingly nonchalant about it."],
+    ["Inconsistent", "Not remaining the same over time.", "The quality is pretty inconsistent."],
+    ["Inevitable", "Impossible to avoid.", "That outcome was inevitable."],
+    ["Redundant", "Unnecessary because it repeats something.", "That extra explanation feels redundant."],
+    ["Versatile", "Useful in many different situations.", "It's a surprisingly versatile tool."],
+    ["Superficial", "Focused only on surface-level details.", "That explanation was pretty superficial."],
+    ["Exaggerated", "Presented as greater than it really is.", "I think the reaction was exaggerated."],
+    ["Perceptive", "Good at noticing and understanding things.", "That's a really perceptive observation."],
+    ["Plausible", "Reasonable enough to be believable.", "That's a plausible explanation."],
+    ["Skeptical", "Not easily convinced.", "I'm still a little skeptical."]
+  ],
+  "charisma": [
+    ["Pick up on details", "Someone casually mentions an interest.", "Ask about that specific interest."],
+    ["Share the spotlight", "Everyone is listening to your story.", "Invite others to share similar experiences."],
+    ["Make humor collaborative", "A friend starts a funny scenario.", "Add something unexpected to their idea."],
+    ["Avoid forced agreement", "You disagree with a popular opinion.", "Explain your view without putting theirs down."],
+    ["Use vivid details", "You're describing a memorable event.", "Mention one detail that brings it to life."],
+    ["Handle compliments", "Someone compliments you.", "Say thanks instead of immediately dismissing it."],
+    ["Read the room", "Your joke doesn't land.", "Move on naturally without explaining the joke."],
+    ["Ask follow-ups", "Someone tells you something surprising.", "Wait, what happened after that?"],
+    ["Embrace silence", "A conversation briefly goes quiet.", "Don't feel pressured to fill every second."],
+    ["Be approachable", "Someone joins your group.", "Make space and include them naturally."]
+  ]
+}
