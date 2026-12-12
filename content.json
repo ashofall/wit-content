@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "slang": [
     [
       "Lowkey",
@@ -75,6 +75,16 @@
       "I'm all for it",
       "Strongly support an idea.",
       "A beach trip? I'm all for it."
+    ],
+    [
+      "I'm with you",
+      "Agree with someone's point.",
+      "Yeah, I'm with you on that."
+    ],
+    [
+      "That tracks",
+      "Something makes sense.",
+      "Knowing him, that tracks."
     ]
   ],
   "humor": [
@@ -152,6 +162,16 @@
       "Overthinking",
       "A simple decision becomes complicated.",
       "We've turned this into a research project."
+    ],
+    [
+      "Slow walker",
+      "Your friend is walking incredibly slowly.",
+      "Are we sightseeing?"
+    ],
+    [
+      "Long loading screen",
+      "A game takes forever to load.",
+      "I've had shorter school days."
     ]
   ],
   "vocab": [
@@ -229,6 +249,16 @@
       "Intuitive",
       "Easy to understand naturally.",
       "The interface feels intuitive."
+    ],
+    [
+      "Witty",
+      "Clever and naturally funny.",
+      "That was a pretty witty response."
+    ],
+    [
+      "Nuance",
+      "A subtle difference in meaning.",
+      "There's a bit more nuance to it."
     ]
   ],
   "charisma": [
@@ -306,6 +336,16 @@
       "Remember details",
       "A friend mentioned an upcoming event.",
       "Ask them how it went."
+    ],
+    [
+      "Play along",
+      "Someone makes a harmless joke.",
+      "Build on the joke instead of explaining it."
+    ],
+    [
+      "Give credit",
+      "Someone shares a clever idea.",
+      "Wait, that's actually a really good point."
     ]
   ]
 }
