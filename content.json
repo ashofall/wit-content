@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "slang": [
+    [
+      "Lowkey",
+      "Express something casually.",
+      "I lowkey wanna go back."
+    ],
+    [
+      "I'm down",
+      "Agree to a plan.",
+      "Yeah, I'm down."
+    ],
+    [
+      "That's fair",
+      "Acknowledge someone's point.",
+      "Honestly, that's fair."
+    ],
+    [
+      "I'm cooked",
+      "You're in trouble or exhausted.",
+      "The test is tomorrow? I'm cooked."
+    ],
+    [
+      "Valid",
+      "Reasonable or understandable.",
+      "That's actually valid."
+    ],
+    [
+      "I'm dead",
+      "Something is extremely funny.",
+      "Nah, I'm dead."
+    ],
+    [
+      "Lock in",
+      "Get serious and focus.",
+      "We actually need to lock in."
+    ],
+    [
+      "My bad",
+      "Casually admit a mistake.",
+      "Oh, my bad."
+    ],
+    [
+      "Say less",
+      "You understand and agree.",
+      "Free food? Say less."
+    ],
+    [
+      "That's wild",
+      "React to something surprising.",
+      "Wait, that's actually wild."
+    ],
+    [
+      "I'm sold",
+      "You've been convinced.",
+      "Ocean view? I'm sold."
+    ],
+    [
+      "No shot",
+      "Express disbelief.",
+      "No shot you actually did that."
+    ],
+    [
+      "Real",
+      "Agree with something relatable.",
+      "That's so real."
+    ],
+    [
+      "Fair enough",
+      "Accept someone's reasoning.",
+      "Fair enough, I get it."
+    ],
+    [
+      "I'm all for it",
+      "Strongly support an idea.",
+      "A beach trip? I'm all for it."
+    ]
+  ],
+  "humor": [
+    [
+      "Taking forever?",
+      "Your friend is still getting ready.",
+      "Should I bring a sleeping bag?"
+    ],
+    [
+      "Running late?",
+      "Your friend finally arrives.",
+      "I was starting to forget what you looked like."
+    ],
+    [
+      "Too many choices",
+      "Your friend can't decide what to order.",
+      "Are we eating today or tomorrow?"
+    ],
+    [
+      "Unexpected homework",
+      "The teacher assigns more work.",
+      "There goes my evening."
+    ],
+    [
+      "Overpacking",
+      "Your friend brings a huge bag.",
+      "Are we moving out?"
+    ],
+    [
+      "Too confident",
+      "Your friend predicts an easy exam.",
+      "I admire the optimism."
+    ],
+    [
+      "Awkward silence",
+      "Everyone suddenly stops talking.",
+      "Great meeting, everyone."
+    ],
+    [
+      "Bad Wi-Fi",
+      "Nothing is loading.",
+      "We're basically offline as a lifestyle."
+    ],
+    [
+      "Early plans",
+      "Someone suggests meeting at 6 AM.",
+      "That's practically yesterday."
+    ],
+    [
+      "Long explanation",
+      "A simple story takes forever.",
+      "Is there a season two?"
+    ],
+    [
+      "Unexpected rain",
+      "It starts raining during your plans.",
+      "Well, that wasn't on the itinerary."
+    ],
+    [
+      "Forgot something",
+      "You walk into a room and forget why.",
+      "Apparently I'm just visiting."
+    ],
+    [
+      "Group indecision",
+      "Nobody can decide where to go.",
+      "Glad we're making progress."
+    ],
+    [
+      "Too many alarms",
+      "Your friend sleeps through every alarm.",
+      "At this point, they're background music."
+    ],
+    [
+      "Overthinking",
+      "A simple decision becomes complicated.",
+      "We've turned this into a research project."
+    ]
+  ],
+  "vocab": [
+    [
+      "Effortless",
+      "Natural, without seeming to try.",
+      "His delivery was effortless."
+    ],
+    [
+      "Subtle",
+      "Not immediately obvious.",
+      "That was a subtle hint."
+    ],
+    [
+      "Articulate",
+      "Able to express ideas clearly.",
+      "She's really articulate."
+    ],
+    [
+      "Anticlimactic",
+      "Disappointing after much excitement.",
+      "The ending was anticlimactic."
+    ],
+    [
+      "Spontaneous",
+      "Happening without planning.",
+      "I prefer spontaneous plans."
+    ],
+    [
+      "Counterproductive",
+      "Having the opposite intended effect.",
+      "Overthinking is counterproductive."
+    ],
+    [
+      "Ambiguous",
+      "Open to multiple interpretations.",
+      "That message was pretty ambiguous."
+    ],
+    [
+      "Ironic",
+      "Contrary to what you'd expect.",
+      "That's kind of ironic."
+    ],
+    [
+      "Compelling",
+      "Strongly interesting or convincing.",
+      "That's a compelling argument."
+    ],
+    [
+      "Genuine",
+      "Sincere and authentic.",
+      "He seems genuinely interested."
+    ],
+    [
+      "Perspective",
+      "A particular way of seeing something.",
+      "That puts things into perspective."
+    ],
+    [
+      "Contradictory",
+      "Containing conflicting ideas.",
+      "Those statements are contradictory."
+    ],
+    [
+      "Intriguing",
+      "Interesting enough to spark curiosity.",
+      "That's an intriguing idea."
+    ],
+    [
+      "Underwhelming",
+      "Less impressive than expected.",
+      "The movie was underwhelming."
+    ],
+    [
+      "Intuitive",
+      "Easy to understand naturally.",
+      "The interface feels intuitive."
+    ]
+  ],
+  "charisma": [
+    [
+      "Ask better questions",
+      "Someone mentions a hobby.",
+      "How did you get into that?"
+    ],
+    [
+      "Use callbacks",
+      "Something reminds you of an earlier joke.",
+      "Bring it back naturally."
+    ],
+    [
+      "Own small mistakes",
+      "You say something awkward.",
+      "Correct yourself and move on."
+    ],
+    [
+      "Tell better stories",
+      "You're sharing something funny.",
+      "Start with the interesting part."
+    ],
+    [
+      "Be specific",
+      "You're complimenting someone's work.",
+      "Mention what you actually liked."
+    ],
+    [
+      "Don't force humor",
+      "A conversation is going well.",
+      "Not every sentence needs a punchline."
+    ],
+    [
+      "Find common ground",
+      "You're meeting someone new.",
+      "Explore interests you both share."
+    ],
+    [
+      "Listen properly",
+      "Someone is explaining something.",
+      "Respond to their point before changing topics."
+    ],
+    [
+      "Disagree naturally",
+      "You have a different opinion.",
+      "I see your point, but I look at it differently."
+    ],
+    [
+      "Include everyone",
+      "Someone is quiet in a group.",
+      "Give them space to join the conversation."
+    ],
+    [
+      "Build on ideas",
+      "Someone suggests something interesting.",
+      "Wait, what if we also did this?"
+    ],
+    [
+      "Be expressive",
+      "You're describing an experience.",
+      "Explain what made it memorable."
+    ],
+    [
+      "Stay curious",
+      "Someone knows something you don't.",
+      "Wait, how does that actually work?"
+    ],
+    [
+      "Avoid overexplaining",
+      "You've already made your point.",
+      "Give the other person room to respond."
+    ],
+    [
+      "Remember details",
+      "A friend mentioned an upcoming event.",
+      "Ask them how it went."
+    ]
+  ]
+}
