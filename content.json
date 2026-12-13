@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "slang": [
     [
       "Lowkey",
@@ -90,6 +90,11 @@
       "I'm not gonna lie",
       "Introduce a candid opinion.",
       "I'm not gonna lie, that was pretty good."
+    ],
+    [
+      "It's not that deep",
+      "Something isn't worth overthinking.",
+      "Dude, it's not that deep."
     ]
   ],
   "humor": [
@@ -182,6 +187,11 @@
       "Still loading",
       "Your friend's phone is extremely slow.",
       "Is it waiting for written permission?"
+    ],
+    [
+      "Wrong direction",
+      "Your friend confidently takes a wrong turn.",
+      "Love the confidence. Questionable navigation."
     ]
   ],
   "vocab": [
@@ -274,6 +284,11 @@
       "Nonchalant",
       "Appearing calm and unconcerned.",
       "He was surprisingly nonchalant about it."
+    ],
+    [
+      "Inconsistent",
+      "Not remaining the same over time.",
+      "The quality is pretty inconsistent."
     ]
   ],
   "charisma": [
@@ -366,6 +381,11 @@
       "Pick up on details",
       "Someone casually mentions an interest.",
       "Ask about that specific interest."
+    ],
+    [
+      "Share the spotlight",
+      "Everyone is listening to your story.",
+      "Invite others to share similar experiences."
     ]
   ]
 }
