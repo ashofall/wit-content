@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "slang": [
     [
       "Lowkey",
@@ -95,6 +95,11 @@
       "It's not that deep",
       "Something isn't worth overthinking.",
       "Dude, it's not that deep."
+    ],
+    [
+      "I feel you",
+      "Show that you understand someone.",
+      "Yeah, I feel you."
     ]
   ],
   "humor": [
@@ -192,6 +197,11 @@
       "Wrong direction",
       "Your friend confidently takes a wrong turn.",
       "Love the confidence. Questionable navigation."
+    ],
+    [
+      "Long voice note",
+      "Someone sends a five-minute voice message.",
+      "Should I listen to this in installments?"
     ]
   ],
   "vocab": [
@@ -289,6 +299,11 @@
       "Inconsistent",
       "Not remaining the same over time.",
       "The quality is pretty inconsistent."
+    ],
+    [
+      "Inevitable",
+      "Impossible to avoid.",
+      "That outcome was inevitable."
     ]
   ],
   "charisma": [
@@ -386,6 +401,11 @@
       "Share the spotlight",
       "Everyone is listening to your story.",
       "Invite others to share similar experiences."
+    ],
+    [
+      "Make humor collaborative",
+      "A friend starts a funny scenario.",
+      "Add something unexpected to their idea."
     ]
   ]
 }
