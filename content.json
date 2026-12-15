@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "slang": [
     [
       "Lowkey",
@@ -100,6 +100,11 @@
       "I feel you",
       "Show that you understand someone.",
       "Yeah, I feel you."
+    ],
+    [
+      "Out of pocket",
+      "Unexpectedly inappropriate or outrageous.",
+      "That comment was out of pocket."
     ]
   ],
   "humor": [
@@ -202,6 +207,11 @@
       "Long voice note",
       "Someone sends a five-minute voice message.",
       "Should I listen to this in installments?"
+    ],
+    [
+      "Too many photos",
+      "Your friend keeps retaking a picture.",
+      "Are we shooting a magazine cover?"
     ]
   ],
   "vocab": [
@@ -304,6 +314,11 @@
       "Inevitable",
       "Impossible to avoid.",
       "That outcome was inevitable."
+    ],
+    [
+      "Redundant",
+      "Unnecessary because it repeats something.",
+      "That extra explanation feels redundant."
     ]
   ],
   "charisma": [
@@ -406,6 +421,11 @@
       "Make humor collaborative",
       "A friend starts a funny scenario.",
       "Add something unexpected to their idea."
+    ],
+    [
+      "Avoid forced agreement",
+      "You disagree with a popular opinion.",
+      "Explain your view without putting theirs down."
     ]
   ]
 }
