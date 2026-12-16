@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "slang": [
     [
       "Lowkey",
@@ -105,6 +105,11 @@
       "Out of pocket",
       "Unexpectedly inappropriate or outrageous.",
       "That comment was out of pocket."
+    ],
+    [
+      "Clutch",
+      "Helpful at exactly the right moment.",
+      "That last-minute save was clutch."
     ]
   ],
   "humor": [
@@ -212,6 +217,11 @@
       "Too many photos",
       "Your friend keeps retaking a picture.",
       "Are we shooting a magazine cover?"
+    ],
+    [
+      "Cold classroom",
+      "The AC is turned way too low.",
+      "I didn't realize we were studying in Antarctica."
     ]
   ],
   "vocab": [
@@ -319,6 +329,11 @@
       "Redundant",
       "Unnecessary because it repeats something.",
       "That extra explanation feels redundant."
+    ],
+    [
+      "Versatile",
+      "Useful in many different situations.",
+      "It's a surprisingly versatile tool."
     ]
   ],
   "charisma": [
@@ -426,6 +441,11 @@
       "Avoid forced agreement",
       "You disagree with a popular opinion.",
       "Explain your view without putting theirs down."
+    ],
+    [
+      "Use vivid details",
+      "You're describing a memorable event.",
+      "Mention one detail that brings it to life."
     ]
   ]
 }
