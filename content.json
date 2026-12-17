@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "slang": [
     [
       "Lowkey",
@@ -110,6 +110,11 @@
       "Clutch",
       "Helpful at exactly the right moment.",
       "That last-minute save was clutch."
+    ],
+    [
+      "I'm here for it",
+      "Express enthusiasm for something.",
+      "Honestly, I'm here for it."
     ]
   ],
   "humor": [
@@ -222,6 +227,11 @@
       "Cold classroom",
       "The AC is turned way too low.",
       "I didn't realize we were studying in Antarctica."
+    ],
+    [
+      "Group project",
+      "Nobody knows what they're supposed to do.",
+      "I love how organized we are."
     ]
   ],
   "vocab": [
@@ -334,6 +344,11 @@
       "Versatile",
       "Useful in many different situations.",
       "It's a surprisingly versatile tool."
+    ],
+    [
+      "Superficial",
+      "Focused only on surface-level details.",
+      "That explanation was pretty superficial."
     ]
   ],
   "charisma": [
@@ -446,6 +461,11 @@
       "Use vivid details",
       "You're describing a memorable event.",
       "Mention one detail that brings it to life."
+    ],
+    [
+      "Handle compliments",
+      "Someone compliments you.",
+      "Say thanks instead of immediately dismissing it."
     ]
   ]
 }
