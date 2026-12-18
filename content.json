@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "slang": [
     [
       "Lowkey",
@@ -115,6 +115,11 @@
       "I'm here for it",
       "Express enthusiasm for something.",
       "Honestly, I'm here for it."
+    ],
+    [
+      "Be so for real",
+      "Express playful disbelief.",
+      "You finished already? Be so for real."
     ]
   ],
   "humor": [
@@ -232,6 +237,11 @@
       "Group project",
       "Nobody knows what they're supposed to do.",
       "I love how organized we are."
+    ],
+    [
+      "Weather forecast",
+      "It rains despite a sunny forecast.",
+      "Apparently the sky didn't get the memo."
     ]
   ],
   "vocab": [
@@ -349,6 +359,11 @@
       "Superficial",
       "Focused only on surface-level details.",
       "That explanation was pretty superficial."
+    ],
+    [
+      "Exaggerated",
+      "Presented as greater than it really is.",
+      "I think the reaction was exaggerated."
     ]
   ],
   "charisma": [
@@ -466,6 +481,11 @@
       "Handle compliments",
       "Someone compliments you.",
       "Say thanks instead of immediately dismissing it."
+    ],
+    [
+      "Read the room",
+      "Your joke doesn't land.",
+      "Move on naturally without explaining the joke."
     ]
   ]
 }
